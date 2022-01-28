@@ -27,7 +27,7 @@ where _device-id_ is the ID you are looking for.
 ## Shelly App
 You can also find the device ID in the Shelly app, under _Settings -> Device Information -> Device ID_.
 
-![Shelly App](/images/shelly-app-device-id.png)
+[[/images/shelly-app-device-id.png|Shelly App]]
 
 Unfortunately only the second part of the ID is shown, so you will need to prefix it with the device’s model name. Here are the prefixes:
 
