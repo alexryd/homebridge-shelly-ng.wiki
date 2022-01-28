@@ -15,7 +15,7 @@ This page will return some JSON encoded data, such as:
 
 The device ID is what comes after `"id":` (but without the quotes).
 
-## Homebridge log
+## Homebridge Log
 If your device has been automatically discovered by this plugin, you can look in the Homebridge log for lines like this:
 
 ```
@@ -23,3 +23,16 @@ If your device has been automatically discovered by this plugin, you can look in
 ```
 
 where _device-id_ is the ID you are looking for.
+
+## Shelly App
+You can also find the device ID in the Shelly app, under _Settings -> Device Information -> Device ID_.
+
+![Shelly App](/images/shelly-app-device-id.png)
+
+Unfortunately only the second part of the ID is shown, so you will need to prefix it with the device’s model name. Here are the prefixes:
+
+| Model              | Prefix |
+| ---                | ---                |
+| Shelly Plus 1      | `shellyplus1-`     |
+| Shelly Plus 1 PM   | `shellyplus1pm-`   |
+| Shelly Pro 4 PM    | `shellypro4pm-`    |
