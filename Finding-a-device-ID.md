@@ -35,4 +35,10 @@ Unfortunately only the second part of the ID is shown, so you will need to prefi
 | ---                | ---                |
 | Shelly Plus 1      | `shellyplus1-`     |
 | Shelly Plus 1 PM   | `shellyplus1pm-`   |
+| Shelly Plus 2 PM   | `shellyplus2pm-`   |
+| Shelly Plus I4     | `shellyplusi4-`    |
+| Shelly Pro 1       | `shellypro1-`      |
+| Shelly Pro 1 PM    | `shellypro1pm-`    |
+| Shelly Pro 2       | `shellypro2-`      |
+| Shelly Pro 2 PM    | `shellypro2pm-`    |
 | Shelly Pro 4 PM    | `shellypro4pm-`    |
